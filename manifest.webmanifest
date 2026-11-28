@@ -1,6 +1,6 @@
 {
-  "name": "Hive Planner",
-  "short_name": "Hive Planner",
+  "name": "Hive + Royal City Planner",
+  "short_name": "Hive + RC",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#070806",

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'hive-planner-oof-split-eye-exit-v1';
+const CACHE_NAME = 'hive-royal-city-combined-v14';
 const ASSETS = [
   './',
   './index.html',
